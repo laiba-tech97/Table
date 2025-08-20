@@ -1,0 +1,41 @@
+table {
+   border-collapse: collapse;
+  width: 70%;
+  margin-bottom: 50px;
+  empty-cells: show;
+}
+
+caption {
+  caption-side: top;
+  font-size: larger;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-decoration: underline;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+thead th {
+  background: #444;
+  color: rgb(232, 248, 247);
+  position: sticky;
+  top: 0;
+  text-align: center;
+  z-index: 1;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+tbody tr:nth-child(even) {
+  background-color: violet;
+  text-transform: capitalize;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: rgb(244, 49, 244);
+   text-transform: capitalize;
+}
